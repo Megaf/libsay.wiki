@@ -15,6 +15,30 @@ After `libsay` is added to your shell or project, you will have access many new 
 The main command is `say`:
 * `say` will parse text from either a string, from the pipe, or from a variable. And, then it will conditionally apply effects and colours according to keywords located in the beginning of your strings.
 
+#### What it adds to your shell
+`libsay` can do a lot more than `say`. It will add the following commands:
+1. `say` -> Adds a nice border around the text.
+2. `draw` -> Allows you to "draw" lines and corners.
+   - Available commands in `draw`:
+     - `topleftcorner`, `top`, `toprightcorner`, `rightside`, `leftside`, `bottomleftcorner`, `bottom`, `bottomrightcorner`
+     - Check the documentation for the full list.
+3. `set_colour fg/bg` -> You can change the colour of your foreground and back ground.
+   - `set_colour fg "colour"` -> For example, `set_colour fg blue` to change text colour to blue.
+   - `set_colour bg "colour"` -> For example, `set_colour bg white` to change the text background to white.
+     - Example:
+       - `set_colour fg red; echo "This text will be in red."; rst`
+       - `set_colour bg blue; set_colour fg white; echo "This text will be in white with a blue background."; rst`
+4. `rst` -> Resets the colours and style to your shells default.
+5. Preformatted styles -> `libsay` comes with some pre selected colour schemes schemes for some types of messages.
+   - `c_debug`, `c_error`, `c_info`, `c_warning`. These are used by `say` as well when reading your input.
+     - Example: `c_error; echo "This text is using the error scheme. Text in red, underlined, with black background."; rst`
+
+There's a lot more! Check the docs!
+
+### Adding to your project
+When you have libsay in your project, and you want highlight for error, warning, information, notices and debug messages, all you have to do is start the messages with either, `ERROR:`, `INFO:`, `WARN:/WARNING`, `DEBUG:`, or `NOTICE` and instead of using `echo` or `printf` you use `say`.
+Just add to the top of your code, `source libsay` and you will be good to go.
+
 ## Install
 1. Simply download `libsay` and put it to any accessible directory.
 2. Then, load the library with `source /path/to/libsay`.
