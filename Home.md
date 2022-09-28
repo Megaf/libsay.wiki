@@ -21,7 +21,7 @@ add decorations of different styles around the text.
 The library can be further extended by making use of styles and commands add-ons.
 
 ## Read more
-* [Install Instruction/Add to your project](https://github.com/Megaf/libsay/wiki/Install)
+* [Install Instructions/Add to your project](https://github.com/Megaf/libsay/wiki/Install)
 * [General Usage](https://github.com/Megaf/libsay/wiki/Usage)
 * [Commands List](https://github.com/Megaf/libsay/wiki/Commands)
 
