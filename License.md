@@ -1,6 +1,6 @@
 `article up to date up to libsay version 1.3-202209.28.193000`
 
-libsay is licensed under the GPL 3 license.
+⚖️ libsay is licensed under the GPL 3 license.
 
 ## Overview
 
