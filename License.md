@@ -5,21 +5,21 @@
 ## Overview
 
 **Permissions**
-✔️ Commercial use
-✔️ Modification
-✔️ Distribution
-✔️ Patent use
-✔️ Private use
+* ✔️ Commercial use
+* ✔️ Modification
+* ✔️ Distribution
+* ✔️ Patent use
+* ✔️ Private use
 
 **Limitations**
-❌ Liability
-❌ Warranty
+* ❌ Liability
+* ❌ Warranty
 
 **Conditions**
-❕ License and copyright notice
-❕ State changes
-❕ Disclose source
-❕ Same license
+* ❕ License and copyright notice
+* ❕ State changes
+* ❕ Disclose source
+* ❕ Same license
 
 **GNU General Public License v3.0**
 ```
