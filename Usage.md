@@ -7,7 +7,7 @@ The libsay library adds a number of commands to your shell and projects!
 On this page we are going to check some of the available commands and their
 functionality.
 
-# say
+**say**
 
 The `say` command can do the following:
 
@@ -22,12 +22,12 @@ The `say` command can do the following:
  * **`DEBUG:`** - Debug messages will be hidden by default, only printed when `$debug` is set to `true` via `debug=true`.
  * "empty line" - Empty lines are parsed as a horizontal line from side to side.
 
-# Text Formatting
+## Text Formatting
 
-## rst
+#### rst
 `rst` command is used to reset all text effects and colours.
 
-## set_colour
+#### set_colour
 
 The `set_colour` command sets background and foreground colours for any command
 ran after `set_colour`.
@@ -41,16 +41,17 @@ set_colour Example:
 
 * `set_colour fg light_cyan; set_colour bg blue; echo "Hello There!"`
 
-## Other text formatting commands
+**Other text formatting commands**
+
 1. `bold_on/bold_off`- Starts/stops bold text.
 2. `italics_on/italics_off` - Starts/stops italic text.
 3. `underline_on/underline_off` - Starts/stops underline text.
 
-Text Formatting Example:
+**Text Formatting Example**
 
 * `printf "The following words are written in "; bold_on; printf "bold, "; bold_off; italics_on; printf "italics, "; italics_off; printf "and "; underline_on; printf "underline."; rst`
 
-# There's a lot more!
+## There's a lot more!
 
 There's a lot libsay can do!
 

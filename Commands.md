@@ -6,9 +6,7 @@ This is a brief overview of the commands available in the `libsay` library.
 
 Commands provided by importing libsay to your shell or project.
 
-## "say"
-
-### General Usage
+## say
 
 |Command              |Argument       |Description                                                       |Example                                    |
 |---------------------|---------------|------------------------------------------------------------------|-------------------------------------------|
@@ -17,7 +15,7 @@ Commands provided by importing libsay to your shell or project.
 |`say --bg-colour`    |"colour"       |Same as above, but with the desired background colour.            |`say --bg-colour cyan "Hello There"`       |
 |`say --align`        |"alignment"    |Same as above, but with the desired colour and text alignment.    |`say --colour green --align right "Hello!"`|
 
-### Help Commands
+**Help Commands**
 
 Each "help command" will list and print examples.
 
@@ -33,9 +31,24 @@ Type `say "command"`
 |`list_border_styles` |none           |See all the available border styles.                              |`say list_border_styles`                   |
 |`list_draw_elements` |none           |Prints all the built-in symbols in the draw command.              |`saw list_draw_elements`                   |
 
-## "set_colour"
+**Environment Variables**
 
-### Setting Colours
+You can also set a number of features in libsay through variables.
+
+|Variable             |Value          |Description                                                       |Example                                    |
+|---------------------|---------------|------------------------------------------------------------------|-------------------------------------------|
+|`colour`             |"colour_name"  |Sets foreground colour. `say list_colours` to see colours list.   |`colour=cyan say "Text is set to cyan!"`   |
+|`bg_colour`          |"colour_name"  |Sets background colour. `say list_colours_bg` to see colours list.|`bg_colour=red say "Background is red!"`   |
+|`align`              |"alignment"    |Aligns text. `say list_aligns` to see alignments.                 |`align=right say "Aligned to the right"`   |
+|`weight`             |"font_weight"  |Sets font "weight". `say list_weights` to see available weights.  |`weight=bold say "You are the bold on!"`   |
+|`minimal_size`       |"number"       |Defines the minimal box internal width.                           |`minimal_size=10 say "12 columns wide."`   |
+|`border_colour`      |"colour_name"  |Set's box lines/border colour. See `say list_border_colours`.     |`border_colour=red say "It's a red box"`   |
+|`style`              |"style_name"   |Set's box lines/border style. See `say list_border_styles`.       |`style=boxsingleline say "Single line!"`   |
+|`debug`              |"boolean"      |If `debug=true` it will print debug messages from your script.    |`debug=true say "DEBUG: Debug is true:"`   |
+
+## Text Formatting
+
+**set_colour**
 
 |Command              |Argument       |Description                                                       |Example                                    |
 |---------------------|---------------|------------------------------------------------------------------|-------------------------------------------|
@@ -44,16 +57,12 @@ Type `say "command"`
 |`set_colour bg`      |"colour"       |Sets the background colour to the desired colour.                 |`set_colour "bg" "black"; echo "Hi"`       |
 |`set_border_colour`  |none           |With `say`, colours the box borders from `$border_colour` var.    |`border_colour=light_cyan say "Hello!"`    |
 
-## Manipulating Text
-
 Commands to manipulate the terminal's text.
 
 |Command              |Argument       |Description                                                       |Example                                    |
 |---------------------|---------------|------------------------------------------------------------------|-------------------------------------------|
 |`symbol_repeat`      |"char" "count" |Repeats a character a certain amount of times.                    |`symbol_repeat "_" "4"`                    |
 |`rst`                |none           |Resets terminal's text style, effects and colours to the default. |`rst`                                      |
-
-## Text Effects
 
 Commands that will apply effects to text.
 
@@ -72,8 +81,6 @@ Commands that will apply effects to text.
 |`crossout_on`        |none           |Strikes-through text.                                             |`crossout_on; echo "A mistake perhaps."`   |
 |`fade_on`            |none           |Makes the text less intense.                                      |`fade_on; echo "Not a very bright string."`|
 
-### Turning text effects off individually.
-
 Some text effect can be individually turned off.
 
 |Command              |Argument       |Description                                                       |Example                                    |
@@ -88,9 +95,9 @@ Some text effect can be individually turned off.
 |`fg_colour_off`      |none           |Sets text colour to terminals default.                            |`fg_colour_off; echo "Default colour."`    |
 |`bg_colour_off`      |none           |Sets text background colour to terminals default.                 |`bg_colour_off; echo "Default colour."`    |
 
-## Default Styles
+**Default Styles**
 
-Apply pre defined styles.
+Applies pre-defined styles.
 
 |Command              |Argument       |Description                                                       |Example                                    |
 |---------------------|---------------|------------------------------------------------------------------|-------------------------------------------|
@@ -102,29 +109,12 @@ Apply pre defined styles.
 |`c_title`            |none           |Uses colour scheme and text effect for "Title" messages.          |`c_title; echo "This Is The Title"; rst`   |
 |`c_normal`           |none           |Uses colour scheme and text effect for "Normal" messages.         |`c_normal; echo "Just a perfect day."; rst`|
 
-## "draw"
+## draw
 
-### Drawing shapes
+**Drawing shapes**
 
 |Command              |Argument       |Description                                                       |Example                                    |
 |---------------------|---------------|------------------------------------------------------------------|-------------------------------------------|
 |`draw`               |"part_name"    |draws pre defined shapes. See `say say list_draw_elements`        |`draw leftside_c line line rightside_c`    |
-
-## libsay environment variables:
-
-You can also set a number of features in libsay through variables.
-
-### Environment variables
-
-|Variable             |Value          |Description                                                       |Example                                    |
-|---------------------|---------------|------------------------------------------------------------------|-------------------------------------------|
-|`colour`             |"colour_name"  |Sets foreground colour. `say list_colours` to see colours list.   |`colour=cyan say "Text is set to cyan!"`   |
-|`bg_colour`          |"colour_name"  |Sets background colour. `say list_colours_bg` to see colours list.|`bg_colour=red say "Background is red!"`   |
-|`align`              |"alignment"    |Aligns text. `say list_aligns` to see alignments.                 |`align=right say "Aligned to the right"`   |
-|`weight`             |"font_weight"  |Sets font "weight". `say list_weights` to see available weights.  |`weight=bold say "You are the bold on!"`   |
-|`minimal_size`       |"number"       |Defines the minimal box internal width.                           |`minimal_size=10 say "12 columns wide."`   |
-|`border_colour`      |"colour_name"  |Set's box lines/border colour. See `say list_border_colours`.     |`border_colour=red say "It's a red box"`   |
-|`style`              |"style_name"   |Set's box lines/border style. See `say list_border_styles`.       |`style=boxsingleline say "Single line!"`   |
-|`debug`              |"boolean"      |If `debug=true` it will print debug messages from your script.    |`debug=true say "DEBUG: Debug is true:"`
 
 For more information [Check the Wiki!](https://github.com/Megaf/libsay/wiki)

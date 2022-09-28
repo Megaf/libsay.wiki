@@ -21,6 +21,7 @@ add decorations of different styles around the text.
 The library can be further extended by making use of styles and commands add-ons.
 
 ## Read more
+
 * [Check libsay's Wiki!](https://github.com/Megaf/libsay/wiki)
 * [Install Instructions/Add to your project](https://github.com/Megaf/libsay/wiki/Install)
 * [General Usage](https://github.com/Megaf/libsay/wiki/Usage)
@@ -28,12 +29,13 @@ The library can be further extended by making use of styles and commands add-ons
 * [License](https://github.com/Megaf/libsay/wiki/License)
 
 ## License
+
 * `libsay` is free to use personally and commercially, you are allowed to modify it as much as you want.
 * It is licensed under GPL 3.
 * Feel free to add it to your project!
 * As long as you don't change the heading of the library and it's files, maintaining the original author and license.
 
-## tag cloud
+**tag cloud**
 `#libsay`, `#shell-script`, `#posix`, `#Linux`, `#parse text`, `#say`,
 
 For more information [Check the Wiki!](https://github.com/Megaf/libsay/wiki)

@@ -1,8 +1,8 @@
 `article up to date up to libsay version 1.3-202209.28.193000`
 
-# Adding to your shell/terminal
+# Install Instructions
 
-## Instructions:
+## Adding libsay to your shell
 
 * In this instruction we are going to install
 the **libsay** to the directory **~/.local/lib**.
@@ -10,6 +10,7 @@ the **libsay** to the directory **~/.local/lib**.
 * Simply copy each `command` and paste it on your terminal.
 * The **.bashrc** file is a list of commands your system runs when you login.
 
+**Instructions**
 
 1. To help us out, let's set some variables first.
  1. `install_dir="$HOME/.local/lib"` # Install location for libsay.
@@ -28,16 +29,15 @@ the **libsay** to the directory **~/.local/lib**.
      1. `echo "source $install_dir/libsay" >> ~/.bashrc`
 6. [Check Usage in the wiki to learn how to use libsay!](https://github.com/Megaf/libsay/wiki/Usage)
 
-# Adding to your project
+## Adding libsay to your project
 
-## Instructions:
+**Instructions**
 
 * In this instruction we are going to install
 the **libsay** to the directory **Your_Project/libs**.
 * All commands are run with user privs.
 * Simply copy each `command` and paste it on your terminal.
 * Please replace **Your_Projects** with the full "PATH" of your Project.
-
 
 1. To help us out, let's set some variables first.
  1. `install_dir="/Your_Projects/libs"` # Install location for libsay.
